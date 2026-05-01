@@ -65,6 +65,7 @@ app.get('/', (req, res) => {
             <p>تجربة عدد الريكويست</p>
             <span class="counter">${req_counter}</span>
             <p style="font-size: 0.9rem;">تحديث الصفحة لزيادة العداد</p>
+            <p style="font-size: 0.9rem;"> ak&jaa.co  </p>
         </div>
     </body>
     </html>
